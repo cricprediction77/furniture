@@ -80,11 +80,13 @@ const visibleCategories = showAll ? categories : categories.slice(0, 4);
         <div className="section-header flex-between">
           <h2 className="section-title">Popular Categories</h2>
          <button
-  className="view-all"
+  className="view-all-btn"
   onClick={() => setShowAll(!showAll)}
 >
-  {showAll ? "Hide" : "View All"} <ArrowRight size={18} />
+  {showAll ? "Hide" : "View All"}
+  <ArrowRight size={18} className="arrow-icon" />
 </button>
+
 
         </div>
 
