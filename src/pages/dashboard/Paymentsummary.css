@@ -1,0 +1,113 @@
+.payment-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+}
+
+.summary-modal {
+  background: #fff;
+  width: 90%;
+  max-width: 500px;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+.summary-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.order-item-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fdfdfd;
+  padding: 10px;
+}
+
+.item-img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.item-info h3 { font-size: 16px; margin: 0; letter-spacing: 0.5px; }
+.item-qty { color: #888; margin: 5px 0 0; font-size: 14px; }
+.item-main-price { margin-left: auto; font-weight: 700; font-size: 18px; }
+
+.divider-line {
+  height: 1px;
+  background: #eee;
+  margin: 20px 0;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #444;
+  font-size: 15px;
+}
+
+.free-tag {
+  background: #4caf50;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.total-section {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total-label { font-size: 20px; font-weight: 800; }
+.total-value { font-size: 22px; font-weight: 800; }
+
+.trust-badges {
+  font-size: 12px;
+  color: #777;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-footer {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.btn-back-outline {
+  flex: 1;
+  padding: 14px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-proceed-pay {
+  flex: 2;
+  padding: 14px;
+  background: #1a202c; /* Matches your dark button theme */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
